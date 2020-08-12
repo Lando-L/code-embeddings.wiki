@@ -53,3 +53,6 @@ python ./src/train.py \
 ```bash
 tensorboard --logs ./logs
 ```
+
+***
+[Next Evaluation](https://github.com/Lando-L/code-embeddings/wiki/Evaluation)
