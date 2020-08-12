@@ -1,4 +1,13 @@
-The project is structured as follows
+The source code of the project is located in the `src` folder.
+
+    - src
+    -- preprocessing
+    --- dataset.py
+    --- vocabulary.py
+    -- training
+    -- evaluate.py
+    -- quickstart.ipynb
+    -- train.py
 
 
 ***
