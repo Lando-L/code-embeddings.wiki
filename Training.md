@@ -36,16 +36,16 @@ Once you have downloaded and preprocessed the dataset go back this repository.
 
 ```bash
 docker build -t code-embeddings .
-docker run --gpus all --rm -it -v <PATH_TO_PREPROCESSED_FOLDER>:/tmp/py150 -p 6006:6006 code-embeddings /bin/bash
+docker run --gpus all --rm -it -v <PATH_TO_EXTRACTED_FOLDER>:/tmp/py150 -p 6006:6006 code-embeddings /bin/bash
 ```
 
 2. Run the training script
 
 ```bash
 python ./src/train.py \
---dict <PATH_TO_PREPROCESSED_DICT> \
---train <PATH_TO_PREPROCESSED_TRAIN> \
---test <PATH_TO_PREPROCESSED_TEST>
+--dict <PATH_TO_EXTRACTED_DICT> \
+--train <PATH_TO_EXTRACTED_TRAIN> \
+--test <PATH_TO_EXTRACTED_TEST>
 ```
 
 3. (Optional) Run tensorboard for better analysis of the training run
