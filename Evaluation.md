@@ -20,7 +20,7 @@ python extract.py examples.json examples.c2s
 
 ## Evaluate
 
-To evaluate a trained model enter the code-embeddings docker container and run the evaluation script.
+To evaluate a trained model enter the code-embeddings docker container and run the evaluation script. (When creating a new container remember to copy the model checkpoints folder).
 
 ```bash
 python ./src/evaluate.py \
