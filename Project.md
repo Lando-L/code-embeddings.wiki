@@ -4,4 +4,4 @@ To get a more in-depth understanding of the project's aim, the final design deci
 
 
 ***
-[Next Structure](https://github.com/Lando-L/code-embeddings/wiki/Structure)
+[Next Training](https://github.com/Lando-L/code-embeddings/wiki/Training)
