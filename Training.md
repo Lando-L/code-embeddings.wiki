@@ -26,7 +26,7 @@ python extract.py --data_dir=<PATH_TO_PY150_FOLDER> --output_dir=<PATH_TO_EXTRAC
 4. Preprocess the data for training
 
 ```bash
-./preprocess.sh <PATH_TO_EXTRACTED_FOLDER>
+sh preprocess.sh <PATH_TO_EXTRACTED_FOLDER>
 ```
 
 ## Model
