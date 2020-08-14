@@ -24,6 +24,7 @@ To evaluate a trained model enter the code-embeddings docker container and run t
 
 ```bash
 python ./src/evaluate.py \
+<OUTPUT_FILE> \
 --dict <PATH_TO_PREPROCESSED_DICT> \
---data <PATH_TO_EXAMPLES> \
+--data <PATH_TO_EXAMPLES>
 ```
